@@ -61,3 +61,11 @@ h1{font-size:32px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .card{margin:0}
 }
+h3{font-family:"Cairo","Segoe UI",Tahoma,sans-serif;font-weight:600;font-size:17px;line-height:1.7;
+margin:18px 0 8px;color:var(--olive)}
+h2+h3{margin-top:14px}
+.note{background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:14px;
+padding:14px 16px;margin:20px 0 0;color:#6b4e16;font-size:17px;line-height:1.9}
+.site-foot{margin:34px 0 0;padding-top:16px;border-top:1px solid var(--gold-line);
+color:var(--ink2);font-size:15px;line-height:1.8;text-align:center;
+font-family:"Cairo","Segoe UI",Tahoma,sans-serif}
